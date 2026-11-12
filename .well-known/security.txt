@@ -1,4 +1,4 @@
 Contact: mailto:hello@brivax.ru
 Preferred-Languages: ru, en
 Canonical: https://brivax.ru/.well-known/security.txt
-Expires: 2027-10-24T16:00:53.878Z
+Expires: 2027-11-12T07:11:43.934Z
