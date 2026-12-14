@@ -15,6 +15,7 @@
 
 ## Кейсы
 - [OneToken — кейс Brivax](https://brivax.ru/work/onetoken/)
+- [CirclePro — кейс Brivax](https://brivax.ru/work/circlepro/)
 - [AnonDrop — кейс Brivax](https://brivax.ru/work/anondrop/)
 - [BodyCraft AI — кейс Brivax](https://brivax.ru/work/bodycraft-ai/)
 - [Fitness AI — кейс Brivax](https://brivax.ru/work/fitness-ai/)
